@@ -9,7 +9,7 @@ datasource db {
 
 model User {
   id            String    @id @default(cuid())
-  username      String?
+  name      String?
   email         String?   @unique
   emailVerified DateTime?
   password      String?
@@ -17,11 +17,22 @@ model User {
 
   accounts       Account[]
   sessions       Session[]
-
+  prompts        Prompt[]
   createdAt      DateTime @default(now())
   updatedAt      DateTime @updatedAt
 }
+model Prompt{
+  id               String @id @default(cuid())
+  idea             String
+  generatedPrompt  String @db.Text
+  model            String
+  tone             String
+  length           String
+  createdAt DateTime @default(now())
 
+  userId   String
+  user    User @relation(fields: [userId],references:[id],onDelete:Cascade)
+}
 model Account {
   id                String  @id @default(cuid())
   userId            String

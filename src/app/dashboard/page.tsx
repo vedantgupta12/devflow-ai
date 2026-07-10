@@ -1,30 +1,15 @@
-import { auth } from "@/auth";
-import { redirect } from "next/navigation";
-import LogoutButton from "@/components/auth/LogoutButton";
-export default async function DashboardPage() {
-  const session = await auth();
+import WelcomeSection from "@/components/dashboard/Welcome";
+import QuickActionsSection from "@/components/dashboard/QuickActions";
+import RecentPrompts from "@/components/dashboard/RecentPrompts";
 
-  if (!session) {
-    redirect("/api/auth/signin");
-  }
+export default function DashboardPage() {
+  return (
+    <main className="min-h-screen bg-slate-950 px-6 py-10 text-white">
+      <WelcomeSection />
 
+      <QuickActionsSection />
 
-console.log(session);
-
-return (
-  <div>
-    <p>ID: {session?.user?.id}</p>
-    <p>Username: {session?.user?.username}</p>
-    <p>Email: {session?.user?.email}</p>
-  </div>
-);
-
-  // return (
-  //   <div>
-  //     <h1>Dashboard</h1>
-  //     <p>Welcome {session.user?.name}</p>
-  //     <p>{session.user?.email}</p>
-  //     <LogoutButton/>
-  //   </div>
-  // );
+      <RecentPrompts />
+    </main>
+  );
 }

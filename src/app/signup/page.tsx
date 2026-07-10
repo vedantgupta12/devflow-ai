@@ -19,7 +19,7 @@ import {
 export default function SignupPage() {
   const router = useRouter();
 
-  const [username, setUsername] = useState("");
+  const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
 
@@ -34,7 +34,7 @@ export default function SignupPage() {
 
     try {
       await axios.post("/api/signup", {
-        username,
+        name,
         email,
         password,
       });
@@ -67,13 +67,13 @@ export default function SignupPage() {
         <CardContent>
           <form onSubmit={handleSignup} className="space-y-5">
             <div className="space-y-2">
-              <Label>Username</Label>
+              <Label>name</Label>
 
               <Input
                 type="text"
                 placeholder="Vedant"
-                value={username}
-                onChange={(e) => setUsername(e.target.value)}
+                value={name}
+                onChange={(e) => setName(e.target.value)}
               />
             </div>
 
@@ -105,13 +105,13 @@ export default function SignupPage() {
               </p>
             )}
 
-            <Button
+            <button
               type="submit"
-              className="w-full"
+              className="w-full py-2 rounded-md bg-blue-600 text-white hover:bg-blue-700"
               disabled={loading}
             >
               {loading ? "Creating Account..." : "Create Account"}
-            </Button>
+            </button>
 
             <p className="text-center text-sm text-slate-400">
               Already have an account?{" "}

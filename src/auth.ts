@@ -19,7 +19,7 @@ export const {
     {
 if (user) {
       token.id = user.id;
-      token.username = user.username;
+      token.name = user.name;
     }
 
       return token;
@@ -28,7 +28,7 @@ if (user) {
     {
   if (session.user) {
       session.user.id = token.id as string;
-      session.user.username = token.username as string;
+      session.user.name = token.name as string;
     }
 
     return session;
