@@ -1,36 +1,226 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 DevFlow AI
 
-## Getting Started
+> An AI-powered Prompt Generator and AI Chat platform built with Next.js, Prisma, PostgreSQL, Gemini, and Groq.
 
-First, run the development server:
+![Next.js](https://img.shields.io/badge/Next.js-16-black)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)
+![Prisma](https://img.shields.io/badge/Prisma-ORM-2D3748)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Neon-336791)
+![License](https://img.shields.io/badge/License-MIT-green)
+
+---
+
+## 🌐 Live Demo
+
+**Live Website:**  
+https://devflow-ai-lyart.vercel.app
+
+---
+
+## 📌 Overview
+
+DevFlow AI is a modern AI-powered productivity platform that helps developers, students, content creators, and professionals generate high-quality prompts using Google's Gemini model while also providing an AI chat assistant powered by Groq.
+
+The application includes secure authentication, prompt history management, cloud database storage, and a responsive user interface.
+
+---
+
+# ✨ Features
+
+## 🤖 AI Prompt Studio
+
+- Generate optimized AI prompts
+- Multiple prompt tones
+- Multiple prompt lengths
+- Multiple AI models
+- Copy generated prompts
+- Save prompts to history
+
+---
+
+## 💬 AI Chat
+
+- Chat powered by Groq Llama 3.3
+- Conversation memory
+- Markdown support
+- Copy AI responses
+- Auto-scroll
+
+---
+
+## 📚 Prompt History
+
+- View saved prompts
+- Search prompts
+- Delete prompts
+- Relative timestamps
+- Responsive history cards
+
+---
+
+## 🔐 Authentication
+
+- Email & Password Login
+- Google OAuth
+- Secure JWT Sessions
+- Protected Routes
+
+---
+
+## 🎨 UI
+
+- Responsive Design
+- Dark Theme
+- Modern Dashboard
+- Smooth Animations
+- Mobile Friendly
+
+---
+
+# 🛠 Tech Stack
+
+## Frontend
+
+- Next.js 16
+- React
+- TypeScript
+- Tailwind CSS
+- shadcn/ui
+
+## Backend
+
+- Next.js Route Handlers
+- Prisma ORM
+- PostgreSQL (Neon)
+
+## Authentication
+
+- Auth.js (NextAuth v5)
+- Google OAuth
+
+## AI APIs
+
+- Google Gemini
+- Groq
+
+## Deployment
+
+- Vercel
+
+---
+
+# 📂 Folder Structure
+
+```bash
+app/
+components/
+lib/
+prisma/
+public/
+validations/
+types/
+```
+
+---
+
+# 📸 Screenshots
+
+> Add screenshots here after deployment.
+
+Example:
+
+- Home Page
+- Dashboard
+- Prompt Studio
+- AI Chat
+- History
+- Login Page
+
+---
+
+# ⚙️ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/hell-12-byte/devflow-ai.git
+```
+
+Go inside the project
+
+```bash
+cd devflow-ai
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Create a `.env` file
+
+```env
+DATABASE_URL=
+
+AUTH_SECRET=
+
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=
+
+GEMINI_API_KEY=
+
+GROQ_API_KEY=
+```
+
+Run Prisma
+
+```bash
+npx prisma migrate deploy
+```
+
+Start the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+# 🚀 Deployment
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The application is deployed on **Vercel** with:
 
-## Learn More
+- Neon PostgreSQL
+- Google OAuth
+- Gemini API
+- Groq API
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# 📖 Future Improvements
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- User Profile Page
+- Favorites
+- Prompt Collections
+- Chat History Persistence
+- Export Prompts
+- Multiple AI Providers
+- AI Streaming Responses
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+# 👨‍💻 Author
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Vedant Gupta**
+
+GitHub:
+https://github.com/hell-12-byte
+
+
+
+---
+
+# 📄 License
+
+This project is licensed under the MIT License.
