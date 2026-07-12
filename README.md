@@ -121,22 +121,9 @@ validations/
 types/
 ```
 
----
 
-# 📸 Screenshots
 
-> Add screenshots here after deployment.
 
-Example:
-
-- Home Page
-- Dashboard
-- Prompt Studio
-- AI Chat
-- History
-- Login Page
-
----
 
 # ⚙️ Installation
 
